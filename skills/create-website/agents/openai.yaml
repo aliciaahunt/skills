@@ -1,0 +1,6 @@
+interface:
+  display_name: "Create Website"
+  short_description: "Create and publish a polished React website"
+  default_prompt: "Use $create-website to create and publish a new React website."
+policy:
+  allow_implicit_invocation: false
